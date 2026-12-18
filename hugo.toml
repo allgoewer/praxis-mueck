@@ -2,6 +2,7 @@ baseURL = 'https://praxis-mueck-spengler.de/'
 locale = 'de'
 title = 'Praxis Mück-Spengler'
 disableKinds = ['taxonomy', 'term', 'rss']
+enableRobotsTXT = true
 
 [params]
   # Name links in der Navigationsleiste (wie im Original)
@@ -16,7 +17,8 @@ disableKinds = ['taxonomy', 'term', 'rss']
     title = 'Heilpraktikerin für Psychotherapie'
     street = 'An der Günz 8'
     city = '89312 Günzburg'
-    phone = '08221/9301192'
+    phone = '08221 9301192'
+    phoneLink = '+4982219301192'
     email = 'info@praxis-mueck-spengler.de'
 
 [menus]
@@ -49,6 +51,13 @@ disableKinds = ['taxonomy', 'term', 'rss']
     name = 'Datenschutz'
     pageRef = '/datenschutz'
     weight = 20
+
+[markup.goldmark.extensions.typographer]
+  # deutsche Anführungszeichen „…“ und ‚…‘
+  leftDoubleQuote = '&bdquo;'
+  rightDoubleQuote = '&ldquo;'
+  leftSingleQuote = '&sbquo;'
+  rightSingleQuote = '&lsquo;'
 
 [markup.goldmark.renderer]
   # erlaubt HTML in Markdown (z. B. <br> und Shortcodes mit HTML)

@@ -1,6 +1,7 @@
 ---
 title: Behandlungsformen
 quote: Nach und nach werden die Dinge zur Ruhe kommen und natürlich ihren Platz finden.
+description: Gesprächsberatung, Autogenes Training, Progressive Muskelrelaxation, Körperwahrnehmung, Mentaltraining und Kinesiologie.
 aliases:
   - /de/p/behandlungsformen-5.html
 ---
@@ -8,15 +9,15 @@ aliases:
 {{< accordion >}}
 
 {{< accordion-item "Gesprächsberatung" >}}
-Die Klientenzentrierten Gesprächsführung nach Rogers unterstützt den Klienten darin aus seiner problematischen Situation heraus für sich selbst Lösungs- und Veränderungsmöglichkeiten zu finden.
+Die klientenzentrierte Gesprächsführung nach Rogers unterstützt den Klienten darin, aus seiner problematischen Situation heraus für sich selbst Lösungs- und Veränderungsmöglichkeiten zu finden.
 {{< /accordion-item >}}
 
 {{< accordion-item "Autogenes Training" >}}
-Das Autogene Training führt in einen Zustand der Tiefenentspannung. Der Übende lernt sich selbst in eine große innere Ruhe zu versetzen. In dieser Ruhe entspannen sich Körper und Seele.
+Das Autogene Training führt in einen Zustand der Tiefenentspannung. Der Übende lernt, sich selbst in eine große innere Ruhe zu versetzen. In dieser Ruhe entspannen sich Körper und Seele.
 {{< /accordion-item >}}
 
 {{< accordion-item "Progressive Muskelrelaxation" >}}
-Durch willentlich und bewußte An- und Entspannung bestimmter Muskelgruppen kommt der Übende bei der Progressiven Muskelrelaxation in einen Zustand tiefer Entspannung seines gesamten Körpers. Es werden muskuläre Verspannungen gelöst.
+Durch willentliche und bewusste An- und Entspannung bestimmter Muskelgruppen kommt der Übende bei der Progressiven Muskelrelaxation in einen Zustand tiefer Entspannung seines gesamten Körpers. Es werden muskuläre Verspannungen gelöst.
 {{< /accordion-item >}}
 
 {{< accordion-item "Körperwahrnehmungsübung" >}}
@@ -29,7 +30,7 @@ Mentaltraining ist eine Vielfalt psychologischer Methoden mit dem Ziel, soziale 
 {{< /accordion-item >}}
 
 {{< accordion-item "Kinesiologie" >}}
-In der Kinesiologie geht man davon aus, dass Körper, Seele und Geist eine Einheit bilden. Sie beschäftigt sich mit den Zusammenhängen zwischen unseren Muskeln, unseren Meridianen und dem Einfluss auf den Energiefluss im gesamten Organismus. Mit Hilfe der Kinesiologie können wir sowohl Blockaden als auch Stress aufdecken und beheben, damit die Energie im ganzen Körper wieder frei fliessen kann. So kommen wir zurück in unsere Balance, um frei und entspannt zu leben.
+In der Kinesiologie geht man davon aus, dass Körper, Seele und Geist eine Einheit bilden. Sie beschäftigt sich mit den Zusammenhängen zwischen unseren Muskeln, unseren Meridianen und dem Einfluss auf den Energiefluss im gesamten Organismus. Mit Hilfe der Kinesiologie können wir sowohl Blockaden als auch Stress aufdecken und beheben, damit die Energie im ganzen Körper wieder frei fließen kann. So kommen wir zurück in unsere Balance, um frei und entspannt zu leben.
 {{< /accordion-item >}}
 
 {{< /accordion >}}

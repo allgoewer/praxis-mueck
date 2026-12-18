@@ -5,7 +5,7 @@
     {{ .title }}<br>
     {{ .street }}<br>
     {{ .city }}</p>
-  <p>Telefon: <a href="tel:{{ replaceRE `[^0-9+]` "" .phone }}">{{ .phone }}</a><br>
+  <p>Telefon: <a href="tel:{{ .phoneLink }}">{{ .phone }}</a><br>
     E-Mail: <a href="mailto:{{ .email }}">{{ .email }}</a></p>
 </div>
 {{- end }}
