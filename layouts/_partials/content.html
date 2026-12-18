@@ -1,0 +1,18 @@
+{{- /* Seiteninhalt: mit "image" im Front Matter zweispaltig (Text links, Bild rechts), sonst einspaltig */ -}}
+<div class="container bottom-space">
+  {{- with .Params.image }}
+  <div class="text-image">
+    <div class="text-image-text">{{ $.Content }}</div>
+    <div class="text-image-media">
+      {{- with resources.Get . }}
+      {{- $img := . }}{{ if gt .Width 1100 }}{{ $img = .Resize "1100x q82" }}{{ end }}
+      <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Params.imageAlt }}" loading="lazy">
+      {{- else }}
+      {{- errorf "Bild %q nicht in assets/ gefunden (Seite %s)" . $.File.Path }}
+      {{- end }}
+    </div>
+  </div>
+  {{- else }}
+  {{ .Content }}
+  {{- end }}
+</div>

@@ -1,0 +1,9 @@
+<footer class="footer">
+  <p>
+    {{- range $i, $e := site.Menus.main }}{{ if $i }} · {{ end }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end -}}
+  </p>
+  <p>
+    {{- range $i, $e := site.Menus.legal }}{{ if $i }} | {{ end }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
+    © Copyright {{ now.Year }} {{ site.Params.copyright }}
+  </p>
+</footer>

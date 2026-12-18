@@ -1,0 +1,11 @@
+{{- /* Kontaktdaten aus hugo.toml ([params.contact]) */ -}}
+{{- with site.Params.contact }}
+<div class="pm-contact">
+  <p><strong>{{ site.Params.name }}</strong><br>
+    {{ .title }}<br>
+    {{ .street }}<br>
+    {{ .city }}</p>
+  <p>Telefon: <a href="tel:{{ replaceRE `[^0-9+]` "" .phone }}">{{ .phone }}</a><br>
+    E-Mail: <a href="mailto:{{ .email }}">{{ .email }}</a></p>
+</div>
+{{- end }}

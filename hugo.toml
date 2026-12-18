@@ -1,0 +1,55 @@
+baseURL = 'https://praxis-mueck-spengler.de/'
+locale = 'de'
+title = 'Praxis Mück-Spengler'
+disableKinds = ['taxonomy', 'term', 'rss']
+
+[params]
+  # Name links in der Navigationsleiste (wie im Original)
+  brand = 'Praxismueckspengler'
+  name = 'Melanie Mück-Spengler'
+  tagline = 'MENTALTRAINING UND KINESIOLOGIE · HEILPRAKTIKERIN FÜR PSYCHOTHERAPIE'
+  description = 'Praxis für ganzheitliche Gesundheitsbildung, naturheilkundliche Psychotherapie und Entspannungsmethoden in Günzburg.'
+  heroImage = 'images/startseite-01.jpg'
+  copyright = 'Praxis Mück-Spengler'
+
+  [params.contact]
+    title = 'Heilpraktikerin für Psychotherapie'
+    street = 'An der Günz 8'
+    city = '89312 Günzburg'
+    phone = '08221/9301192'
+    email = 'info@praxis-mueck-spengler.de'
+
+[menus]
+  [[menus.main]]
+    name = 'Willkommen'
+    pageRef = '/'
+    weight = 10
+  [[menus.main]]
+    name = 'Über mich'
+    pageRef = '/ueber-mich'
+    weight = 20
+  [[menus.main]]
+    name = 'Ganzheitliche Begleitung'
+    pageRef = '/ganzheitliche-begleitung'
+    weight = 30
+  [[menus.main]]
+    name = 'Behandlungsformen'
+    pageRef = '/behandlungsformen'
+    weight = 40
+  [[menus.main]]
+    name = 'Kontakt'
+    pageRef = '/kontakt'
+    weight = 50
+
+  [[menus.legal]]
+    name = 'Impressum'
+    pageRef = '/impressum'
+    weight = 10
+  [[menus.legal]]
+    name = 'Datenschutz'
+    pageRef = '/datenschutz'
+    weight = 20
+
+[markup.goldmark.renderer]
+  # erlaubt HTML in Markdown (z. B. <br> und Shortcodes mit HTML)
+  unsafe = true

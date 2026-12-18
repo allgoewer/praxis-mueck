@@ -1,0 +1,10 @@
+{{- $bg := "" -}}
+{{- with resources.Get site.Params.heroImage -}}
+  {{- $bg = (.Resize "2000x q80").RelPermalink -}}
+{{- end -}}
+<header class="header" style="background-image: url({{ $bg | safeURL }});" title="{{ site.Params.name }}">
+  <div class="header-content">
+    <h1 class="header-title">{{ site.Params.name }}</h1>
+    <p class="header-tagline">{{ site.Params.tagline }}</p>
+  </div>
+</header>
