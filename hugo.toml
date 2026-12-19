@@ -28,7 +28,7 @@ enableRobotsTXT = true
   [[menus.main]]
     name = 'Über mich'
     pageRef = '/ueber-mich'
-    weight = 20
+    weight = 45
   [[menus.main]]
     name = 'Ganzheitliche Begleitung'
     pageRef = '/ganzheitliche-begleitung'
