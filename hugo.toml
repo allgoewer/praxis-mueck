@@ -5,8 +5,6 @@ disableKinds = ['taxonomy', 'term', 'rss']
 enableRobotsTXT = true
 
 [params]
-  # Name links in der Navigationsleiste
-  brand = 'Praxis Mück'
   name = 'Melanie Mück'
   # Zeilen unter dem Namen im Kopfbild (eine Zeile pro Eintrag)
   tagline = ['KINESIOLOGIE UND MENTALTRAINING', 'HEILPRAKTIKERIN FÜR PSYCHOTHERAPIE']
