@@ -1,37 +1,107 @@
 ---
 title: Behandlungsformen
 quote: Nach und nach werden die Dinge zur Ruhe kommen und natürlich ihren Platz finden.
-description: Gesprächsberatung, Autogenes Training, Progressive Muskelrelaxation, Körperwahrnehmung, Mentaltraining und Kinesiologie.
+description: Kinesiologie, Brain Gym®, Autogenes Training, Progressive Muskelrelaxation, Mentaltraining und Gesprächsberatung.
 aliases:
   - /de/p/behandlungsformen-5.html
 ---
 
 {{< accordion >}}
 
-{{< accordion-item "Gesprächsberatung" >}}
-Die klientenzentrierte Gesprächsführung nach Rogers unterstützt den Klienten darin, aus seiner problematischen Situation heraus für sich selbst Lösungs- und Veränderungsmöglichkeiten zu finden.
+{{< accordion-item "Kinesiologie" >}}
+### Wie funktioniert Kinesiologie?
+
+Das wesentliche Element der Kinesiologie ist der sogenannte **Muskeltest**.
+
+Dabei wird ein leichter Druck auf einen ausgestreckten Arm ausgeübt und die Muskelreaktion beobachtet.
+
+In der Kinesiologie wird dieser Test genutzt, um körperliche Reaktionen in unterschiedlichen Situationen wahrzunehmen und als Ausgangspunkt für die weitere Begleitung zu verwenden.
+
+In meiner Arbeit stehen vor allem das persönliche Gespräch, Ihre individuellen Bedürfnisse und die bewusste Wahrnehmung Ihres Körpers im Mittelpunkt.
+
+Gemeinsam schauen wir, welche Themen Sie beschäftigen und welche Impulse für Sie hilfreich sein könnten.
+
+**Dabei geht es nicht darum, etwas zu erzwingen, sondern darum, die eigenen Möglichkeiten zu entdecken und neue Wege zuzulassen.**
+
+_Die Kinesiologie ist ein erfahrungsheilkundliches Verfahren; ihre Wirksamkeit ist wissenschaftlich nicht belegt. Sie ersetzt keine ärztliche Diagnose oder Behandlung._
+{{< /accordion-item >}}
+
+{{< accordion-item "Brain Gym®" >}}
+### Lernen und persönliche Entwicklung durch Bewegung
+
+**Bewegung bringt nicht nur unseren Körper, sondern auch unsere Gedanken in Schwung.**
+
+Brain Gym® bedeutet übersetzt „Gehirngymnastik“ und ist eine besondere Methode aus dem Bereich der Edu-Kinestetik, auch pädagogische Kinesiologie genannt.
+
+Die Grundidee dahinter ist, Bewegung gezielt einzusetzen, um Lernprozesse, Konzentration und persönliche Entwicklung zu begleiten.
+
+### Wie funktioniert Brain Gym®?
+
+Unser Gehirn und unser Körper arbeiten im Alltag ständig zusammen.
+
+Ob wir lesen, schreiben, lernen, uns konzentrieren oder neue Herausforderungen meistern: Viele Tätigkeiten erfordern das Zusammenspiel von Wahrnehmung, Bewegung und Aufmerksamkeit.
+
+Genau hier setzt Brain Gym® an.
+
+Durch einfache Bewegungsübungen werden unterschiedliche Bewegungsabläufe und die bewusste Wahrnehmung des eigenen Körpers angesprochen.
+
+_Brain Gym® ist ein Verfahren der pädagogischen Kinesiologie; seine Wirksamkeit ist wissenschaftlich nicht belegt. Es ersetzt keine ärztliche Diagnose oder Behandlung._
 {{< /accordion-item >}}
 
 {{< accordion-item "Autogenes Training" >}}
-Das Autogene Training führt in einen Zustand der Tiefenentspannung. Der Übende lernt, sich selbst in eine große innere Ruhe zu versetzen. In dieser Ruhe entspannen sich Körper und Seele.
+**Entspannung beginnt in uns selbst.**
+
+Das Autogene Training ist eine Entspannungsmethode, bei der Sie lernen, sich mithilfe Ihrer eigenen Vorstellungskraft bewusst in einen Zustand tiefer Ruhe und Entspannung zu versetzen.
+
+Durch einfache Übungen, innere Bilder und beruhigende Gedankenformeln können sich körperliche und seelische Anspannungen lösen.
+
+Mit regelmäßigem Üben entwickeln Sie die Fähigkeit, selbstständig zur Ruhe zu kommen, den Alltag gelassener zu meistern und Ihr inneres Gleichgewicht zu stärken.
+
+**Nehmen Sie sich Zeit für sich selbst, lassen Sie den Alltag hinter sich und entdecken Sie Ihre ganz persönliche Quelle der Ruhe.**
 {{< /accordion-item >}}
 
 {{< accordion-item "Progressive Muskelrelaxation" >}}
-Durch willentliche und bewusste An- und Entspannung bestimmter Muskelgruppen kommt der Übende bei der Progressiven Muskelrelaxation in einen Zustand tiefer Entspannung seines gesamten Körpers. Muskuläre Verspannungen können sich dabei lösen.
-{{< /accordion-item >}}
+**Entspannung beginnt mit bewusstem Loslassen.**
 
-{{< accordion-item "Körperwahrnehmungsübung" >}}
-Zu einem gesunden Körper gehört auch Beweglichkeit und Dehnbarkeit. Dies hat Einfluss auf das allgemeine und das psychische Wohlbefinden eines jeden Menschen.\
-Die richtige Körperhaltung, das Fühlen und Wahrnehmen des eigenen Körpers werden durch sanfte Übungen und die richtige Atemtechnik unterstützt.
+Die Progressive Muskelentspannung ist eine bewährte Entspannungsmethode, bei der durch das gezielte Anspannen und anschließende Entspannen verschiedener Muskelgruppen ein Zustand tiefer körperlicher Ruhe erreicht werden kann.
+
+Durch den bewussten Wechsel zwischen Anspannung und Entspannung lernen Sie, Ihren Körper besser wahrzunehmen und muskuläre Verspannungen zu reduzieren.
+
+Mit regelmäßiger Übung kann diese Methode helfen, Stress abzubauen, innere Ruhe zu finden und mehr Gelassenheit in den Alltag zu bringen.
+
+**Lernen Sie, Anspannung bewusst loszulassen und Ihrem Körper die Ruhe zu schenken, die er braucht.**
 {{< /accordion-item >}}
 
 {{< accordion-item "Mentaltraining" >}}
-Mentaltraining ist eine Vielfalt psychologischer Methoden mit dem Ziel, soziale Kompetenz, emotionale Kompetenz, kognitive Fähigkeiten, Belastbarkeit, Selbstbewusstsein, mentale Stärke und das Wohlbefinden zu steigern.
+**Gedanken bewusst lenken – innere Stärke entfalten.**
+
+Unsere Gedanken haben einen großen Einfluss auf unsere Gefühle, unser Verhalten und unser Wohlbefinden.
+
+Stress, Selbstzweifel, Ängste oder negative Denkmuster können uns im Alltag belasten und daran hindern, unsere eigenen Fähigkeiten und Möglichkeiten zu erkennen.
+
+Mentaltraining umfasst verschiedene psychologische Methoden, die uns dabei unterstützen können, unsere Gedanken bewusster wahrzunehmen, persönliche Stärken zu entwickeln und neue Perspektiven zu gewinnen.
+
+Durch gezielte Übungen können Sie lernen, Ihre mentale Stärke zu fördern, Ihr Selbstvertrauen aufzubauen und Herausforderungen mit mehr Ruhe und Gelassenheit zu begegnen.
+
+Mentaltraining kann dabei helfen, die Konzentration zu verbessern, die emotionale Ausgeglichenheit zu stärken und einen bewussteren Umgang mit Stress und belastenden Gedanken zu entwickeln.
+
+**Im Mittelpunkt stehen dabei immer Sie als Mensch mit Ihren individuellen Bedürfnissen, Wünschen und persönlichen Zielen.**
+
+Entdecken Sie Ihre inneren Ressourcen und lernen Sie, Ihre Gedanken bewusster für sich zu nutzen.
+
+**Denn der erste Schritt zu einer Veränderung beginnt oft mit einem neuen Gedanken.**
 {{< /accordion-item >}}
 
-{{< accordion-item "Kinesiologie" >}}
-In der Kinesiologie geht man davon aus, dass Körper, Seele und Geist eine Einheit bilden. Sie beschäftigt sich mit den Zusammenhängen zwischen unseren Muskeln, unseren Meridianen und dem Einfluss auf den Energiefluss im gesamten Organismus. Ziel der Kinesiologie ist es, Stress und Blockaden bewusst zu machen und zu lösen, damit die Energie im Körper wieder frei fließen kann – und Sie so wieder mehr in Ihre Balance finden.\
-_Die Kinesiologie ist ein erfahrungsheilkundliches Verfahren; ihre Wirksamkeit ist wissenschaftlich nicht belegt. Sie ersetzt keine ärztliche Diagnose oder Behandlung._
+{{< accordion-item "Gesprächsberatung" >}}
+### Im Gespräch neue Wege entdecken.
+
+Die klientenzentrierte Gesprächsführung nach Carl Rogers unterstützt Sie dabei, belastende Lebenssituationen besser zu verstehen und eigene Lösungs- und Veränderungsmöglichkeiten zu entwickeln.
+
+Im Mittelpunkt stehen Sie als Mensch mit Ihren persönlichen Erfahrungen, Gefühlen und Bedürfnissen.
+
+Durch einfühlsames Zuhören, Wertschätzung und eine vertrauensvolle Gesprächsatmosphäre möchte ich Ihnen helfen, neue Perspektiven zu entdecken und Ihre eigenen Stärken wieder bewusster wahrzunehmen.
+
+**Denn häufig liegt der erste Schritt zur Veränderung darin, sich selbst besser zu verstehen.**
 {{< /accordion-item >}}
 
 {{< /accordion >}}

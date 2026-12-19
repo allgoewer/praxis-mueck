@@ -251,6 +251,9 @@ img {
 .accordion-body p:last-child {
   margin-bottom: 0;
 }
+.accordion-body > :first-child {
+  margin-top: 0;
+}
 
 /* ---------- Abschlussblock mit Lotusblume ---------- */
 .pm-closing {
