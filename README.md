@@ -2,6 +2,9 @@
 
 Static rebuild of https://praxis-mueck-spengler.de with [Hugo](https://gohugo.io) (no theme, no JavaScript framework).
 
+Preview: **https://llgoewer.de/praxis-mueck/** (GitHub Pages, rebuilt on every push to `main` by
+`.github/workflows/pages.yml`; marked `noindex`).
+
 ```sh
 hugo server        # local preview at http://localhost:1313
 hugo --minify      # build into public/ (upload this folder)
