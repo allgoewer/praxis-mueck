@@ -106,6 +106,20 @@ img {
   background-position: center;
   background-repeat: no-repeat;
   color: #ffffff;
+  position: relative;
+}
+/* Hinweis „im Aufbau" als Streifen oben im Kopfbild */
+.header-wip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 6px 16px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #163642;
+  background: rgba(255, 255, 255, 0.85);
 }
 /* halbtransparente Box, damit der Text unabhängig vom Bildausschnitt lesbar bleibt */
 .header-content {
@@ -290,6 +304,12 @@ img {
 @media (max-width: 767px) {
   .header {
     min-height: 300px;
+  }
+  .header:has(.header-wip) {
+    padding-top: 48px;
+  }
+  .header-wip {
+    font-size: 0.8rem;
   }
   .header .header-title {
     font-size: 1.4rem;

@@ -10,6 +10,8 @@ enableRobotsTXT = true
   tagline = ['KINESIOLOGIE UND MENTALTRAINING', 'HEILPRAKTIKERIN FÜR PSYCHOTHERAPIE']
   description = 'Praxis für ganzheitliche Gesundheitsbildung, naturheilkundliche Psychotherapie und Entspannungsmethoden in Günzburg.'
   heroImage = 'images/startseite-01.jpg'
+  # Hinweis oben im Kopfbild; zum Ausblenden auskommentieren oder leeren
+  wipNotice = 'Diese Website befindet sich im Aufbau. Inhalte können sich noch ändern.'
   copyright = 'Praxis Mück'
 
   [params.contact]
