@@ -11,7 +11,7 @@ aliases:
 {{< accordion-item "Kinesiologie" >}}
 ### Wie funktioniert Kinesiologie?
 
-Das wesentliche Element der Kinesiologie ist der sogenannte **Muskeltest**.
+Das wesentliche Element der Kinesiologie ist der sogenannte Muskeltest.
 
 Dabei wird ein leichter Druck auf einen ausgestreckten Arm ausgeübt und die Muskelreaktion beobachtet.
 
@@ -29,7 +29,7 @@ _Die Kinesiologie ist ein erfahrungsheilkundliches Verfahren; ihre Wirksamkeit i
 {{< accordion-item "Brain Gym®" >}}
 ### Lernen und persönliche Entwicklung durch Bewegung
 
-**Bewegung bringt nicht nur unseren Körper, sondern auch unsere Gedanken in Schwung.**
+Bewegung bringt nicht nur unseren Körper, sondern auch unsere Gedanken in Schwung.
 
 Brain Gym® bedeutet übersetzt „Gehirngymnastik“ und ist eine besondere Methode aus dem Bereich der Edu-Kinestetik, auch pädagogische Kinesiologie genannt.
 
@@ -43,13 +43,13 @@ Ob wir lesen, schreiben, lernen, uns konzentrieren oder neue Herausforderungen m
 
 Genau hier setzt Brain Gym® an.
 
-Durch einfache Bewegungsübungen werden unterschiedliche Bewegungsabläufe und die bewusste Wahrnehmung des eigenen Körpers angesprochen.
+**Durch einfache Bewegungsübungen werden unterschiedliche Bewegungsabläufe und die bewusste Wahrnehmung des eigenen Körpers angesprochen.**
 
 _Brain Gym® ist ein Verfahren der pädagogischen Kinesiologie; seine Wirksamkeit ist wissenschaftlich nicht belegt. Es ersetzt keine ärztliche Diagnose oder Behandlung._
 {{< /accordion-item >}}
 
 {{< accordion-item "Autogenes Training" >}}
-**Entspannung beginnt in uns selbst.**
+### Entspannung beginnt in uns selbst
 
 Das Autogene Training ist eine Entspannungsmethode, bei der Sie lernen, sich mithilfe Ihrer eigenen Vorstellungskraft bewusst in einen Zustand tiefer Ruhe und Entspannung zu versetzen.
 
@@ -61,7 +61,7 @@ Mit regelmäßigem Üben entwickeln Sie die Fähigkeit, selbstständig zur Ruhe 
 {{< /accordion-item >}}
 
 {{< accordion-item "Progressive Muskelrelaxation" >}}
-**Entspannung beginnt mit bewusstem Loslassen.**
+### Entspannung beginnt mit bewusstem Loslassen
 
 Die Progressive Muskelentspannung ist eine bewährte Entspannungsmethode, bei der durch das gezielte Anspannen und anschließende Entspannen verschiedener Muskelgruppen ein Zustand tiefer körperlicher Ruhe erreicht werden kann.
 
@@ -73,7 +73,7 @@ Mit regelmäßiger Übung kann diese Methode helfen, Stress abzubauen, innere Ru
 {{< /accordion-item >}}
 
 {{< accordion-item "Mentaltraining" >}}
-**Gedanken bewusst lenken – innere Stärke entfalten.**
+### Gedanken bewusst lenken – innere Stärke entfalten
 
 Unsere Gedanken haben einen großen Einfluss auf unsere Gefühle, unser Verhalten und unser Wohlbefinden.
 
@@ -85,7 +85,7 @@ Durch gezielte Übungen können Sie lernen, Ihre mentale Stärke zu fördern, Ih
 
 Mentaltraining kann dabei helfen, die Konzentration zu verbessern, die emotionale Ausgeglichenheit zu stärken und einen bewussteren Umgang mit Stress und belastenden Gedanken zu entwickeln.
 
-**Im Mittelpunkt stehen dabei immer Sie als Mensch mit Ihren individuellen Bedürfnissen, Wünschen und persönlichen Zielen.**
+Im Mittelpunkt stehen dabei immer Sie als Mensch mit Ihren individuellen Bedürfnissen, Wünschen und persönlichen Zielen.
 
 Entdecken Sie Ihre inneren Ressourcen und lernen Sie, Ihre Gedanken bewusster für sich zu nutzen.
 
@@ -93,7 +93,7 @@ Entdecken Sie Ihre inneren Ressourcen und lernen Sie, Ihre Gedanken bewusster f�
 {{< /accordion-item >}}
 
 {{< accordion-item "Gesprächsberatung" >}}
-### Im Gespräch neue Wege entdecken.
+### Im Gespräch neue Wege entdecken
 
 Die klientenzentrierte Gesprächsführung nach Carl Rogers unterstützt Sie dabei, belastende Lebenssituationen besser zu verstehen und eigene Lösungs- und Veränderungsmöglichkeiten zu entwickeln.
 
