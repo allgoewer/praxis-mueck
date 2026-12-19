@@ -17,7 +17,7 @@ Das Autogene Training führt in einen Zustand der Tiefenentspannung. Der Übende
 {{< /accordion-item >}}
 
 {{< accordion-item "Progressive Muskelrelaxation" >}}
-Durch willentliche und bewusste An- und Entspannung bestimmter Muskelgruppen kommt der Übende bei der Progressiven Muskelrelaxation in einen Zustand tiefer Entspannung seines gesamten Körpers. Es werden muskuläre Verspannungen gelöst.
+Durch willentliche und bewusste An- und Entspannung bestimmter Muskelgruppen kommt der Übende bei der Progressiven Muskelrelaxation in einen Zustand tiefer Entspannung seines gesamten Körpers. Muskuläre Verspannungen können sich dabei lösen.
 {{< /accordion-item >}}
 
 {{< accordion-item "Körperwahrnehmungsübung" >}}
@@ -30,7 +30,8 @@ Mentaltraining ist eine Vielfalt psychologischer Methoden mit dem Ziel, soziale 
 {{< /accordion-item >}}
 
 {{< accordion-item "Kinesiologie" >}}
-In der Kinesiologie geht man davon aus, dass Körper, Seele und Geist eine Einheit bilden. Sie beschäftigt sich mit den Zusammenhängen zwischen unseren Muskeln, unseren Meridianen und dem Einfluss auf den Energiefluss im gesamten Organismus. Mit Hilfe der Kinesiologie können wir sowohl Blockaden als auch Stress aufdecken und beheben, damit die Energie im ganzen Körper wieder frei fließen kann. So kommen wir zurück in unsere Balance, um frei und entspannt zu leben.
+In der Kinesiologie geht man davon aus, dass Körper, Seele und Geist eine Einheit bilden. Sie beschäftigt sich mit den Zusammenhängen zwischen unseren Muskeln, unseren Meridianen und dem Einfluss auf den Energiefluss im gesamten Organismus. Ziel der Kinesiologie ist es, Stress und Blockaden bewusst zu machen und zu lösen, damit die Energie im Körper wieder frei fließen kann – und Sie so wieder mehr in Ihre Balance finden.\
+_Die Kinesiologie ist ein erfahrungsheilkundliches Verfahren; ihre Wirksamkeit ist wissenschaftlich nicht belegt. Sie ersetzt keine ärztliche Diagnose oder Behandlung._
 {{< /accordion-item >}}
 
 {{< /accordion >}}

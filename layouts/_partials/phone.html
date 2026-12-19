@@ -1,0 +1,6 @@
+{{- /* Telefonnummer, Base64-kodiert; assets/js/contact.js macht daraus einen tel:-Link */ -}}
+{{- with site.Params.contact -}}
+<a class="pm-obf" data-k="t" data-v="{{ base64Encode .phoneLink }}" data-t="{{ base64Encode .phone }}">
+  {{- range $i, $c := split .phone "" }}{{ if and $i (eq (mod $i 3) 0) }}<span></span>{{ end }}{{ $c }}{{ end -}}
+</a>
+{{- end -}}

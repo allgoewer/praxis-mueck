@@ -1,7 +1,7 @@
 ---
 title: Kontakt
 quote: Selbst ein Weg von 1000 Meilen beginnt mit einem Schritt.
-description: Kontakt zur Praxis Mück-Spengler in Günzburg – Telefon, E-Mail und Adresse.
+description: Kontakt zur Praxis Mück in Günzburg – Telefon, E-Mail und Adresse.
 aliases:
   - /de/p/kontakt-6.html
 ---

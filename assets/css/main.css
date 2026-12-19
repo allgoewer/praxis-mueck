@@ -1,4 +1,4 @@
-/* Praxis Mück-Spengler – Nachbau des bisherigen Designs (Bootstrap 3 + Theme) ohne Framework */
+/* Praxis Mück – Nachbau des bisherigen Designs (Bootstrap 3 + Theme) ohne Framework */
 
 /* ---------- Schrift (selbst gehostet, keine Google-Anfragen) ---------- */
 @font-face {
@@ -107,10 +107,17 @@ img {
   background-repeat: no-repeat;
   color: #ffffff;
 }
+/* halbtransparente Box, damit der Text unabhängig vom Bildausschnitt lesbar bleibt */
 .header-content {
-  width: 100%;
-  padding: 0 5%;
+  width: fit-content;
+  max-width: 90%;
+  margin: 0 5% 0 auto;
+  padding: 16px 24px;
   text-align: right;
+  background: rgba(22, 54, 66, 0.5);
+  border-radius: var(--pm-radius);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
 }
 .header .header-title {
   color: var(--pm-orange);

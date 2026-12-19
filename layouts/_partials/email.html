@@ -1,0 +1,5 @@
+{{- /* E-Mail-Adresse, Base64-kodiert; assets/js/contact.js macht daraus einen mailto:-Link */ -}}
+{{- with site.Params.contact.email -}}
+{{- $parts := split . "@" -}}
+<a class="pm-obf" data-k="m" data-v="{{ base64Encode . }}" data-t="{{ base64Encode . }}">{{ index $parts 0 }} [at] {{ replace (index $parts 1) "." " [punkt] " }}</a>
+{{- end -}}

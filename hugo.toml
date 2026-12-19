@@ -1,17 +1,17 @@
 baseURL = 'https://praxis-mueck-spengler.de/'
 locale = 'de'
-title = 'Praxis Mück-Spengler'
+title = 'Praxis Mück'
 disableKinds = ['taxonomy', 'term', 'rss']
 enableRobotsTXT = true
 
 [params]
-  # Name links in der Navigationsleiste (wie im Original)
-  brand = 'Praxismueckspengler'
-  name = 'Melanie Mück-Spengler'
+  # Name links in der Navigationsleiste
+  brand = 'Praxis Mück'
+  name = 'Melanie Mück'
   tagline = 'MENTALTRAINING UND KINESIOLOGIE · HEILPRAKTIKERIN FÜR PSYCHOTHERAPIE'
   description = 'Praxis für ganzheitliche Gesundheitsbildung, naturheilkundliche Psychotherapie und Entspannungsmethoden in Günzburg.'
   heroImage = 'images/startseite-01.jpg'
-  copyright = 'Praxis Mück-Spengler'
+  copyright = 'Praxis Mück'
 
   [params.contact]
     title = 'Heilpraktikerin für Psychotherapie'

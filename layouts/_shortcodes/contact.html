@@ -5,7 +5,7 @@
     {{ .title }}<br>
     {{ .street }}<br>
     {{ .city }}</p>
-  <p>Telefon: <a href="tel:{{ .phoneLink }}">{{ .phone }}</a><br>
-    E-Mail: <a href="mailto:{{ .email }}">{{ .email }}</a></p>
+  <p>Telefon: {{ partial "phone.html" . }}<br>
+    E-Mail: {{ partial "email.html" . }}</p>
 </div>
 {{- end }}

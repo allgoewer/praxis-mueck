@@ -20,6 +20,6 @@ Trauer
 Traumafolgen
 ADHS
 Hochsensibilität
-körperliche Symptome und Beschwerden
+psychische Belastungen, die sich auch körperlich äußern
 uvm.
 {{< /cards >}}

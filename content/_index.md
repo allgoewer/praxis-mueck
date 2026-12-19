@@ -3,7 +3,7 @@ title: Willkommen
 quote: "Denn: Ihr Körper kennt die Antwort!"
 image: images/blumeimgla.jpeg
 imageAlt: ""
-description: Praxis für ganzheitliche Gesundheitsbildung, naturheilkundliche Psychotherapie und Entspannungsmethoden in Günzburg – Melanie Mück-Spengler, Heilpraktikerin für Psychotherapie.
+description: Praxis für ganzheitliche Gesundheitsbildung, naturheilkundliche Psychotherapie und Entspannungsmethoden in Günzburg – Melanie Mück, Heilpraktikerin für Psychotherapie.
 aliases:
   - /de
   - /de/p/willkommen-2.html
@@ -19,4 +19,4 @@ Viele körperliche Symptome und emotionale Themen haben auf vielfältige Weise E
 
 Ich begleite Sie gerne, indem wir auf das Zusammenspiel von Körper, Seele und Geist schauen,
 damit Sie einen bewussten und achtsamen Umgang mit sich selbst bekommen.\
-Dadurch steigert sich Ihr Wohlbefinden und Sie leben leichter!
+So kann sich Ihr Wohlbefinden steigern und das Leben leichter werden.
