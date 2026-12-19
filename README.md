@@ -26,6 +26,18 @@ Shortcodes for content: `{{< cards >}}` (one entry per line), `{{< accordion >}}
 
 Old CMS URLs (`/de/p/*.html`) redirect to the new ones via `aliases` in the front matter.
 
+## Flyer
+
+A5 flyer (front and back) in the same design: `flyer/flyer.html`, rendered to `flyer/flyer-a5.pdf`.
+After changing texts on the website, update the flyer by hand and re-render:
+
+```sh
+cd flyer && chromium --headless --no-pdf-header-footer --allow-file-access-from-files \
+  --print-to-pdf=flyer-a5.pdf flyer.html
+```
+
+The PDF has no bleed; for a print shop, ask about their bleed requirements (usually 3 mm).
+
 ## Open legal to-dos
 
 Before uploading the new site:

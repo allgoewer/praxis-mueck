@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Flyer – Praxis Mück</title>
+<!-- A5-Flyer (Vorder- und Rückseite). PDF erzeugen: siehe README.md -->
+<style>
+  @font-face {
+    font-family: "Nunito Sans";
+    font-weight: 200 1000;
+    src: url("../static/fonts/nunito-sans-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: "Nunito Sans";
+    font-weight: 200 1000;
+    src: url("../static/fonts/nunito-sans-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113;
+  }
+
+  /* Farben wie auf der Website (assets/css/main.css) */
+  :root {
+    --pm-blue-dark: #3685ab;
+    --pm-orange: #e88b2f;
+    --pm-petrol: #163642;
+    --pm-text: #242424;
+    --pm-text-soft: #4c5c62;
+    --pm-block: whitesmoke;
+    --pm-radius: 4mm;
+  }
+
+  @page { size: A5; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Nunito Sans", sans-serif;
+    color: var(--pm-text);
+    font-size: 9pt;
+    line-height: 1.45;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 148mm;
+    height: 210mm;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    break-after: page;
+  }
+  .page:last-child { break-after: auto; }
+  h2, h3 { font-weight: 400; line-height: 1.15; margin: 0; color: var(--pm-text); }
+  p { margin: 0 0 2.2mm; color: var(--pm-text-soft); }
+  .inner { padding: 0 11mm; }
+
+  /* ---------- Vorderseite ---------- */
+  .hero {
+    height: 78mm;
+    background: #163642 url("../assets/images/startseite-01.jpg") center / cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 8mm;
+  }
+  .hero-box {
+    background: rgba(22, 54, 66, 0.5);
+    border-radius: var(--pm-radius);
+    padding: 4mm 5.5mm;
+    text-align: right;
+  }
+  .hero-name { color: var(--pm-orange); font-size: 19pt; margin: 0 0 2mm; }
+  .hero-tagline {
+    color: #fff;
+    opacity: 0.92;
+    font-size: 8.5pt;
+    letter-spacing: 0.04em;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  .welcome { padding-top: 7mm; }
+  .welcome h2 { font-size: 15pt; margin-bottom: 2mm; }
+  .lead { color: var(--pm-text); font-weight: 700; margin-bottom: 2.5mm; }
+
+  .cards-title { font-size: 11pt; margin: 4mm 0 2.5mm; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 1fr;
+    gap: 2mm;
+  }
+  .card {
+    border: 0.3mm solid #e5e5e5;
+    border-radius: 2.5mm;
+    padding: 1.8mm 2mm;
+    display: flex;
+    align-items: center;
+    gap: 1.6mm;
+    color: var(--pm-blue-dark);
+    font-size: 8.3pt;
+    line-height: 1.2;
+  }
+  .card svg { flex: none; width: 3.4mm; height: 3.4mm; fill: var(--pm-orange); }
+
+  .closing {
+    margin-top: auto;
+    background: var(--pm-block);
+    text-align: center;
+    padding: 6mm 10mm 7mm;
+  }
+  .closing img { width: 30mm; height: auto; display: block; margin: 0 auto 2.5mm; }
+  .closing h3 { font-size: 13pt; }
+
+  /* ---------- Rückseite ---------- */
+  .back-top { padding-top: 8mm; }
+  .back h2 { font-size: 15pt; margin-bottom: 3mm; }
+  .methods { margin: 0; padding: 0; list-style: none; }
+  .methods li {
+    padding: 0.6mm 0 0.6mm 3.5mm;
+    border-left: 0.8mm solid var(--pm-orange);
+    margin-bottom: 1.6mm;
+    line-height: 1.3;
+  }
+  .methods strong { display: block; color: var(--pm-blue-dark); font-weight: 700; font-size: 9.2pt; }
+  .methods span { color: var(--pm-text-soft); font-size: 8pt; }
+
+  .notice {
+    margin: 3mm 0 0;
+    font-size: 7pt;
+    line-height: 1.4;
+    color: var(--pm-text-soft);
+  }
+
+  .about {
+    display: flex;
+    gap: 5mm;
+    align-items: center;
+    margin-top: 4mm;
+  }
+  .about img { width: 22mm; height: auto; border-radius: 2.5mm; flex: none; }
+  .about p { margin: 0; }
+  .about .sig { margin-top: 1.5mm; color: var(--pm-text); font-weight: 700; }
+
+  .contact {
+    margin-top: auto;
+    background: var(--pm-petrol);
+    color: #fff;
+    padding: 5mm 11mm;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6mm;
+  }
+  .contact h3 { color: var(--pm-orange); font-size: 13pt; margin-bottom: 2mm; }
+  .contact p { color: #fff; margin: 0; font-size: 9pt; line-height: 1.55; }
+  .contact .web { margin-top: 1.5mm; color: #fff; opacity: 0.85; }
+  .qr { background: #fff; padding: 2mm; border-radius: 2mm; flex: none; text-align: center; }
+  .qr img { width: 22mm; height: 22mm; display: block; }
+  .qr small { display: block; color: var(--pm-petrol); font-size: 6pt; margin-top: 1mm; }
+</style>
+</head>
+<body>
+
+<!-- ======================= Vorderseite ======================= -->
+<section class="page">
+  <div class="hero">
+    <div class="hero-box">
+      <h2 class="hero-name">Melanie Mück</h2>
+      <p class="hero-tagline">KINESIOLOGIE UND MENTALTRAINING<br>HEILPRAKTIKERIN FÜR PSYCHOTHERAPIE</p>
+    </div>
+  </div>
+
+  <div class="inner welcome">
+    <h2>Herzlich willkommen in meiner Praxis</h2>
+    <p class="lead">Für ganzheitliche Gesundheitsbildung, naturheilkundliche Psychotherapie, Kinesiologie und Entspannungsmethoden</p>
+    <p>In meiner Praxis betrachte ich den Menschen in seiner Ganzheit und richte den Blick auf das Zusammenspiel von Körper, Seele und Geist. Mein Anliegen ist es, Sie darin zu begleiten, Ihre eigenen Stärken und Ressourcen wiederzuentdecken und Ihrem Leben mit mehr Gelassenheit und Leichtigkeit zu begegnen.</p>
+
+    <h3 class="cards-title">Ich begleite Sie ganzheitlich bei</h3>
+    <div class="cards">
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M1.8 13.2 5 10.4l4.3 4.7L20.6 2.6 23 5 9.4 20.6z"/></svg>Stress</div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M1.8 13.2 5 10.4l4.3 4.7L20.6 2.6 23 5 9.4 20.6z"/></svg>Burnout</div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M1.8 13.2 5 10.4l4.3 4.7L20.6 2.6 23 5 9.4 20.6z"/></svg>Überforderung</div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M1.8 13.2 5 10.4l4.3 4.7L20.6 2.6 23 5 9.4 20.6z"/></svg>psychischen Belastungen</div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M1.8 13.2 5 10.4l4.3 4.7L20.6 2.6 23 5 9.4 20.6z"/></svg>belastenden Lebensereignissen</div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M1.8 13.2 5 10.4l4.3 4.7L20.6 2.6 23 5 9.4 20.6z"/></svg>innerer Unruhe</div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M1.8 13.2 5 10.4l4.3 4.7L20.6 2.6 23 5 9.4 20.6z"/></svg>Angstgefühlen</div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M1.8 13.2 5 10.4l4.3 4.7L20.6 2.6 23 5 9.4 20.6z"/></svg>Selbstzweifeln</div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M1.8 13.2 5 10.4l4.3 4.7L20.6 2.6 23 5 9.4 20.6z"/></svg>Schlafstörungen</div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M1.8 13.2 5 10.4l4.3 4.7L20.6 2.6 23 5 9.4 20.6z"/></svg>Trauer</div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M1.8 13.2 5 10.4l4.3 4.7L20.6 2.6 23 5 9.4 20.6z"/></svg>Traumafolgen</div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M1.8 13.2 5 10.4l4.3 4.7L20.6 2.6 23 5 9.4 20.6z"/></svg>Hochsensibilität</div>
+    </div>
+  </div>
+
+  <div class="closing">
+    <img src="../static/images/lotusblume.svg" alt="">
+    <h3>Denn: Ihr Körper kennt die Antwort!</h3>
+  </div>
+</section>
+
+<!-- ======================= Rückseite ======================= -->
+<section class="page back">
+  <div class="inner back-top">
+    <h2>Behandlungsformen</h2>
+    <ul class="methods">
+      <li><strong>Kinesiologie</strong><span>Mit dem Muskeltest körperliche Reaktionen wahrnehmen – als Ausgangspunkt für Gespräch und Begleitung.</span></li>
+      <li><strong>Brain Gym®</strong><span>Einfache Bewegungsübungen, die Lernen, Konzentration und persönliche Entwicklung begleiten.</span></li>
+      <li><strong>Aufstellungen</strong><span>Persönliche Anliegen und Beziehungen im Raum sichtbar machen und neue Blickwinkel gewinnen.</span></li>
+      <li><strong>Autogenes Training</strong><span>Mit der eigenen Vorstellungskraft zu tiefer Ruhe und Entspannung finden.</span></li>
+      <li><strong>Progressive Muskelrelaxation</strong><span>Durch bewusstes An- und Entspannen den Körper besser wahrnehmen und loslassen lernen.</span></li>
+      <li><strong>Mentaltraining</strong><span>Gedanken bewusst lenken, Selbstvertrauen stärken und gelassener mit Stress umgehen.</span></li>
+      <li><strong>Gesprächsberatung</strong><span>Klientenzentrierte Gesprächsführung nach Carl Rogers – im Gespräch eigene Lösungswege entdecken.</span></li>
+    </ul>
+
+    <p class="notice"><strong>Hinweis:</strong> Kinesiologie, Brain Gym® und Aufstellungen sind erfahrungsheilkundliche Verfahren, deren Wirksamkeit wissenschaftlich nicht belegt ist. Sie ersetzen keine ärztliche Diagnose oder Behandlung; körperliche Erkrankungen werden in meiner Praxis nicht diagnostiziert oder behandelt. Ein Heilversprechen ist mit keiner der beschriebenen Methoden verbunden. Bitte unterbrechen Sie laufende ärztliche Behandlungen nicht ohne Rücksprache mit Ihrer Ärztin oder Ihrem Arzt.</p>
+
+    <div class="about">
+      <img src="../assets/images/mueck-spengler001.jpeg" alt="Melanie Mück">
+      <div>
+        <p>Ich hole Sie dort ab, wo Sie gerade stehen – mit Herzlichkeit, Einfühlungsvermögen und Wertschätzung. In Ihrem Tempo und auf Ihrem ganz persönlichen Weg.</p>
+        <p class="sig">Ich freue mich auf Ihren Anruf!<br>Ihre Melanie Mück</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact">
+    <div>
+      <h3>Kontakt</h3>
+      <p>Melanie Mück · Heilpraktikerin für Psychotherapie<br>
+         An der Günz 8 · 89312 Günzburg<br>
+         Telefon 08221 9301192<br>
+         info@praxis-mueck-spengler.de</p>
+      <p class="web">www.praxis-mueck-spengler.de</p>
+    </div>
+    <div class="qr">
+      <img src="qr-website.svg" alt="QR-Code zur Website">
+      <small>zur Website</small>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
