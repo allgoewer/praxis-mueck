@@ -1,7 +1,7 @@
 ---
 title: Behandlungsformen
 quote: Nach und nach werden die Dinge zur Ruhe kommen und natürlich ihren Platz finden.
-description: Kinesiologie, Brain Gym®, Autogenes Training, Progressive Muskelrelaxation, Mentaltraining und Gesprächsberatung.
+description: Kinesiologie, Brain Gym®, Aufstellungen, Autogenes Training, Progressive Muskelrelaxation, Mentaltraining und Gesprächsberatung.
 aliases:
   - /de/p/behandlungsformen-5.html
 ---
@@ -42,6 +42,20 @@ Ob wir lesen, schreiben, lernen, uns konzentrieren oder neue Herausforderungen m
 Genau hier setzt Brain Gym® an.
 
 **Durch einfache Bewegungsübungen werden unterschiedliche Bewegungsabläufe und die bewusste Wahrnehmung des eigenen Körpers angesprochen.**
+{{< /accordion-item >}}
+
+{{< accordion-item "Aufstellungen" >}}
+### Beziehungen sichtbar machen – neue Blickwinkel gewinnen
+
+Jeder Mensch ist Teil verschiedener Systeme: der Familie, der Partnerschaft, des Freundeskreises oder des beruflichen Umfelds. Die Beziehungen in diesen Systemen prägen, wie wir uns fühlen, wie wir handeln und wie wir Entscheidungen treffen.
+
+Bei einer Aufstellung wird ein persönliches Anliegen im Raum sichtbar gemacht. In der Einzelsitzung geschieht dies zum Beispiel mit Figuren oder Bodenankern, die für Personen, Gefühle oder Lebensbereiche stehen. Sie stellen diese so auf, wie es sich für Sie stimmig anfühlt.
+
+So entsteht ein Bild Ihrer Situation, das wir gemeinsam betrachten. Oft zeigt sich dabei, wo Nähe oder Abstand besteht, was Halt gibt oder was belastet.
+
+Im Gespräch und durch behutsames Verändern des Bildes können Sie neue Sichtweisen entdecken und ausprobieren, wie sich andere Positionen anfühlen.
+
+**Dabei bestimmen Sie selbst, wie weit und in welchem Tempo wir gehen.**
 {{< /accordion-item >}}
 
 {{< accordion-item "Autogenes Training" >}}
@@ -102,4 +116,4 @@ Durch einfühlsames Zuhören, Wertschätzung und eine vertrauensvolle Gesprächs
 
 {{< /accordion >}}
 
-**Hinweis:** Kinesiologie und Brain Gym® sind erfahrungsheilkundliche Verfahren, deren Wirksamkeit wissenschaftlich nicht belegt ist. Sie ersetzen keine ärztliche Diagnose oder Behandlung; körperliche Erkrankungen werden in meiner Praxis nicht diagnostiziert oder behandelt. Ein Heilversprechen ist mit keiner der hier beschriebenen Methoden verbunden. Bitte unterbrechen Sie laufende ärztliche Behandlungen nicht ohne Rücksprache mit Ihrer Ärztin oder Ihrem Arzt.
+**Hinweis:** Kinesiologie, Brain Gym® und Aufstellungen sind erfahrungsheilkundliche Verfahren, deren Wirksamkeit wissenschaftlich nicht belegt ist. Sie ersetzen keine ärztliche Diagnose oder Behandlung; körperliche Erkrankungen werden in meiner Praxis nicht diagnostiziert oder behandelt. Ein Heilversprechen ist mit keiner der hier beschriebenen Methoden verbunden. Bitte unterbrechen Sie laufende ärztliche Behandlungen nicht ohne Rücksprache mit Ihrer Ärztin oder Ihrem Arzt.
