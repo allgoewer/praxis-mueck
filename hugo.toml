@@ -8,7 +8,8 @@ enableRobotsTXT = true
   # Name links in der Navigationsleiste
   brand = 'Praxis Mück'
   name = 'Melanie Mück'
-  tagline = 'MENTALTRAINING UND KINESIOLOGIE · HEILPRAKTIKERIN FÜR PSYCHOTHERAPIE'
+  # Zeilen unter dem Namen im Kopfbild (eine Zeile pro Eintrag)
+  tagline = ['KINESIOLOGIE UND MENTALTRAINING', 'HEILPRAKTIKERIN FÜR PSYCHOTHERAPIE']
   description = 'Praxis für ganzheitliche Gesundheitsbildung, naturheilkundliche Psychotherapie und Entspannungsmethoden in Günzburg.'
   heroImage = 'images/startseite-01.jpg'
   copyright = 'Praxis Mück'
