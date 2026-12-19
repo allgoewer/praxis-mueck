@@ -22,8 +22,6 @@ In meiner Arbeit stehen vor allem das persönliche Gespräch, Ihre individuellen
 Gemeinsam schauen wir, welche Themen Sie beschäftigen und welche Impulse für Sie hilfreich sein könnten.
 
 **Dabei geht es nicht darum, etwas zu erzwingen, sondern darum, die eigenen Möglichkeiten zu entdecken und neue Wege zuzulassen.**
-
-_Die Kinesiologie ist ein erfahrungsheilkundliches Verfahren; ihre Wirksamkeit ist wissenschaftlich nicht belegt. Sie ersetzt keine ärztliche Diagnose oder Behandlung._
 {{< /accordion-item >}}
 
 {{< accordion-item "Brain Gym®" >}}
@@ -44,8 +42,6 @@ Ob wir lesen, schreiben, lernen, uns konzentrieren oder neue Herausforderungen m
 Genau hier setzt Brain Gym® an.
 
 **Durch einfache Bewegungsübungen werden unterschiedliche Bewegungsabläufe und die bewusste Wahrnehmung des eigenen Körpers angesprochen.**
-
-_Brain Gym® ist ein Verfahren der pädagogischen Kinesiologie; seine Wirksamkeit ist wissenschaftlich nicht belegt. Es ersetzt keine ärztliche Diagnose oder Behandlung._
 {{< /accordion-item >}}
 
 {{< accordion-item "Autogenes Training" >}}
@@ -105,3 +101,5 @@ Durch einfühlsames Zuhören, Wertschätzung und eine vertrauensvolle Gesprächs
 {{< /accordion-item >}}
 
 {{< /accordion >}}
+
+**Hinweis:** Kinesiologie und Brain Gym® sind erfahrungsheilkundliche Verfahren, deren Wirksamkeit wissenschaftlich nicht belegt ist. Sie ersetzen keine ärztliche Diagnose oder Behandlung; körperliche Erkrankungen werden in meiner Praxis nicht diagnostiziert oder behandelt. Ein Heilversprechen ist mit keiner der hier beschriebenen Methoden verbunden. Bitte unterbrechen Sie laufende ärztliche Behandlungen nicht ohne Rücksprache mit Ihrer Ärztin oder Ihrem Arzt.
