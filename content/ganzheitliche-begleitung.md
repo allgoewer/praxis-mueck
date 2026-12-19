@@ -1,7 +1,7 @@
 ---
 title: Ganzheitliche Begleitung
 quote: Verwandle große Schwierigkeiten in kleine und kleine in gar keine.
-description: Ganzheitliche Begleitung bei Stress, Burnout, Ängsten, Schlafstörungen, Trauer, Traumafolgen, ADHS, Hochsensibilität und körperlichen Beschwerden.
+description: Ganzheitliche Begleitung bei Stress, Burnout, Ängsten, Schlafstörungen, Trauer, Traumafolgen und Hochsensibilität.
 aliases:
   - /de/p/ganzheitliche-begleitung-4.html
 ---
@@ -11,15 +11,14 @@ aliases:
 {{< cards >}}
 Stress
 Burnout
+Überforderung
 psychische Belastungen
 belastende Lebensereignisse
 innere Unruhe
 Angstgefühle
+Selbstzweifel
 Schlafstörungen
 Trauer
 Traumafolgen
-ADHS
 Hochsensibilität
-psychische Belastungen, die sich auch körperlich äußern
-uvm.
 {{< /cards >}}
